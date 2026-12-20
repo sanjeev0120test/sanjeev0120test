@@ -9,7 +9,7 @@
 Designing and scale large scale, distributed and customer facing systems with strong focus on:
 
 - Reliability Engineering (SLO driven systems, service ownership, production readiness, resilient service design)
-- Deep Observability (metrics, logs, traces)
+- Observability (metrics, logs, traces and profiles)
 - Cloud Native and Multi Cloud Architecture
 - Platform Engineering (internal developer platforms, golden paths, self-service infrastructure)
 - AIOps, GitOps and MLOps
