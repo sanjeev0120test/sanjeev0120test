@@ -17,7 +17,7 @@ Designing and scale large scale, distributed and customer facing systems with st
 - AI Reliability Engineering (evaluation, guardrails, observability and cost control for LLM and agent systems)
 - Software Supply Chain Security and Policy as Code
 
-I build systems that:
+Designing and building systems that:
 
 - **Scale predictably under load**
 - **Fail gracefully and recover automatically**
