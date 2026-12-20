@@ -107,7 +107,7 @@ Metrics • Logs • Traces (3 pillars)
 Continuous Profiling • Events • Real User Monitoring • Synthetic Monitoring  
 Prometheus • Grafana • OpenTelemetry • Alertmanager  
 OpenTelemetry Collector • Grafana Loki • Tempo • Mimir • Thanos • Jaeger • Pyroscope  
-Splunk • New Relic • Datadog  
+Splunk • New Relic • Grafana • Datadog  
 SLI • SLO • SLA • Error Budgets  
 Error Budget Policies • Multi-window Multi-burn-rate Alerting • SLOs as Code (OpenSLO, Sloth)  
 Golden Signals • RED Method • USE Method • Critical User Journeys  
