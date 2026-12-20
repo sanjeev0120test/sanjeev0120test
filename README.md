@@ -6,12 +6,11 @@
 
 ## About Me
 
-I design and scale **large-scale, distributed, customer-facing systems** with a strong focus on:
+Designing and scale large scale, distributed and customer facing systems with strong focus on:
 
-- Reliability Engineering (SLO-driven systems)
-- Application Reliability Engineering (service ownership, production readiness, resilient service design)
+- Reliability Engineering (SLO driven systems, service ownership, production readiness, resilient service design)
 - Deep Observability (metrics, logs, traces)
-- Cloud-Native and Multi-Cloud Architecture
+- Cloud Native and Multi Cloud Architecture
 - Platform Engineering (internal developer platforms, golden paths, self-service infrastructure)
 - AIOps, GitOps and MLOps
 - AI/LLM-driven Automation and Agentic Workflows
@@ -171,7 +170,7 @@ AI FinOps: Token Cost Attribution • Prompt Caching • Model Right-sizing
 ### Programming and Backend Engineering
 
 Languages:  
-Python • Java • JavaScript • TypeScript • Node.js • Groovy • Go
+Python • Java • JavaScript • TypeScript • Node.js • Dot Net • Groovy • Go
 
 Core Concepts:  
 Data Structures • Algorithms • OOP • Design Patterns • Concurrency • Testing Strategy
