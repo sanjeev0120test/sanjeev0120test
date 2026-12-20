@@ -287,7 +287,6 @@ Telemetry Governance: Sampling • Retention • Cardinality Budgets
 ## Connect With Me
 
 Bengaluru, India  
-Phone: 9958093381  
 Email: sanjeev901115@gmail.com  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sanjeev%20Mishra-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sanjeev0120)  
