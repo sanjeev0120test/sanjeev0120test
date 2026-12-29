@@ -1,0 +1,30 @@
+name: ci
+
+# Profile repo gate: README must be present and non-empty, and LICENSE must exist.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile-check:
+    name: profile check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check README and LICENSE
+        run: |
+          test -s README.md
+          test -f LICENSE
