@@ -8,4 +8,6 @@ https://github.com/sanjeev0120test/sanjeev0120test/security/advisories/new
 
 ## Merge policy
 
+The `main` ruleset requires a pull request plus `profile check` and `secrets scan`.
 Pull requests merge only after checks succeed. Dependabot security fixes merge only after checks succeed. Non-security major updates stay open.
+Direct pushes to `main` are blocked.
